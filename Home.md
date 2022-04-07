@@ -1,6 +1,8 @@
 # How to use the engine
 ### Tutorials
-Creating a window
-
+Setting up your project
+Creating the player
+8-way movement
+Tilemaps
 
 ### Examples
